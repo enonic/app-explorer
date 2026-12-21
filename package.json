@@ -91,7 +91,7 @@
     "rollup-plugin-external-globals": "^0.13.0",
     "sass": "^1",
     "tsdown": "^0.23.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^6.4.6"
   },
   "license": "Apache-2.0",
