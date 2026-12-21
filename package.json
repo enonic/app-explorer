@@ -89,7 +89,7 @@
     "oxlint": "^1.94.0",
     "precompress": "^13.1.1",
     "rollup-plugin-external-globals": "^0.13.0",
-    "sass": "^1",
+    "sass": "^2",
     "tsdown": "^0.23.2",
     "typescript": "^7.1.2",
     "vite": "^6.4.6"
